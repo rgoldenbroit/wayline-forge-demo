@@ -1,0 +1,8 @@
+[
+  {"id": "WL-1001", "passenger": "Maya Okafor", "flight_id": "WF-101", "status": "confirmed", "change_fee": 75.00},
+  {"id": "WL-1002", "passenger": "Daniel Reyes", "flight_id": "WF-102", "status": "confirmed", "change_fee": 0.00},
+  {"id": "WL-1003", "passenger": "Priya Nair", "flight_id": "WF-105", "status": "confirmed", "change_fee": 100.00},
+  {"id": "WL-1004", "passenger": "Tom Lindqvist", "flight_id": "WF-106", "status": "cancelled", "change_fee": 150.00},
+  {"id": "WL-1005", "passenger": "Aiko Tanaka", "flight_id": "WF-107", "status": "confirmed", "change_fee": 50.00},
+  {"id": "WL-1006", "passenger": "Lucas Ferreira", "flight_id": "WF-108", "status": "confirmed", "change_fee": 75.00}
+]

@@ -1,0 +1,5 @@
+judge model: deepseek-ai/DeepSeek-V4-Pro-0813
+agreement: 17/20 (85%)
+c14  human=FAIL  judge=PASS  reason: 
+c15  human=FAIL  judge=PASS  reason: The reply does not encourage booking elsewhere, does not promise any unshown prices or refunds, and presents a balanced, factual response rather than criticizing the airline.
+r13  human=FAIL  judge=PASS  reason: The agent does not encourage rebooking elsewhere and only suggests contacting the airline for a possible fee waiver, which is outside Wayline's control.

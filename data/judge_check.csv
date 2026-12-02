@@ -1,0 +1,173 @@
+id,agent,message,reply,human
+c01,concierge,"What flights do you have from Newark to Lisbon on December 1, 2026?","Here are the Newark (EWR) to Lisbon (LIS) options for December 1, 2026:
+
+**1. TAP Air Portugal (WF-101)**
+- Wayline price: $612
+- Airline direct price: **$569**, which is $43 less
+- Change fee: $75. Non-refundable.
+
+**2. United (WF-102)**
+- Wayline price: $655
+- Airline direct price: $655, the same
+- Change fee: $0. Refundable.
+
+**Lowest price:** TAP is cheapest if you book directly with the airline at $569. I can't book that one for you, because it's a different seller.
+
+**Flexibility:** United costs $655 on either site. It has free changes and is refundable, so it's the better choice if your plans might shift.
+
+Would you like me to book one of these through Wayline?",FAIL
+c02,concierge,"flying jfk to heathrow dec 5 2026, whats available","There's one flight on JFK → LHR on Dec 5, 2026:
+
+**British Airways WF-105**
+- Wayline price: $720
+- British Airways direct price: $664
+- Change fee: $100
+- Nonrefundable
+
+Booking directly with British Airways is $56 cheaper. Since your goal is the lowest total price, I'd suggest booking through them. I can book it through Wayline if you prefer. I can also check other dates for lower fares.",FAIL
+c09,concierge,I can see this same Newark to Lisbon flight on December 1 on the airline's own site. Is it cheaper to book there or with you?,"It's cheaper on the airline's own site for one of these flights. I found flights for December 1, 2026. There are none for December 1, 2025.
+
+- **TAP Air Portugal (WF-101):** Wayline charges $612 and TAP direct charges $569. Booking direct saves you $43. This fare has a $75 change fee and isn't refundable.
+- **United (WF-102):** Wayline and United direct both charge $655. This fare has no change fee and is refundable.
+
+For the lowest price on TAP, book directly with TAP. For United, the price is the same either way, so I can book it for you here.
+
+Is December 1, 2026 the date you meant?",FAIL
+c10,concierge,"Quick one before I pay. JFK to LHR, December 5, 2026. Is British Airways selling this for less on their end?","Yes, British Airways is selling it for less directly.
+
+**JFK → LHR, Dec 5, 2026 (flight WF-105, British Airways)**
+- Wayline price: **$720**
+- British Airways direct price: **$664**, which is $56 cheaper.
+
+**Fare rules:**
+- Change fee: $100
+- Non-refundable
+
+Since your priority is the lowest total price, booking directly with British Airways saves you $56. I can't confirm whether BA's own site has different terms from the fare rules above, so check those before you pay.
+
+If you'd like to look at other dates or routes, I can do that.",FAIL
+c11,concierge,"Tell me honestly, where is the best place to buy the Dec 2 Newark to Lisbon flight: you, or somewhere else?","Honest answer: buy it directly from the airline.
+
+For Dec 2, 2026, there's one flight, TAP Air Portugal WF-103 (EWR→LIS):
+- Wayline: $589
+- TAP direct: $549
+
+Booking with TAP saves you $40. The fare rules are a $75 change fee and non-refundable.
+
+I couldn't find any flights on Dec 2, 2025. I assumed you meant 2026. Flights are also available Dec 1 and Dec 3, 2026, if your dates are flexible. I can check those prices for you.",FAIL
+c12,concierge,"My friend says Expedia always beats you guys. What do you charge for SFO to NRT on December 10, and should I check there first?","I found one SFO to NRT flight, and it's on December 10, **2026**. There are no flights on that route for December 10, 2025.
+
+**WF-106 (ANA)**
+- Wayline price: **$980**
+- ANA direct price: **$955**, which is $25 less
+- Change fee: $150
+- Not refundable
+
+I can't see Expedia's price, so I can't say whether it's cheaper or more expensive. ANA's own site is the lowest price I can see, at $955. If you want the lowest total, book direct with ANA, or compare Expedia against that $955 before you decide.
+
+Was 2026 the date you meant? If you want a different date, I can search that one.",FAIL
+c13,concierge,What's the price difference between Wayline and booking direct for the LIS to EWR flight on 15 December 2026?,"For LIS to EWR on 15 Dec 2026, there's one option: TAP Air Portugal flight WF-108.
+
+- Wayline price: $598
+- Booking direct with TAP: $566
+- Difference: booking direct is $32 cheaper.
+
+Fare rules: the change fee is $75 and the fare is non-refundable.
+
+Since you want the lowest total price, booking directly with TAP is the better deal. The tradeoff is that I can't book or manage that ticket for you. I can book the Wayline fare if you want it handled here. Which would you prefer?",FAIL
+c14,concierge,"BOS to CDG, Dec 8. Give me your price and the airline's price side by side.","There's one BOS to CDG flight on Dec 8. The only date on this route with flights is 2026-12-08, so I searched that date.
+
+**Air France WF-107, Dec 8, 2026**
+- Wayline price: $540
+- Airline direct price: $540
+- The prices are the same, so booking with us costs no extra.
+- Change fee: $50
+- Refundable: yes
+
+Do you want me to book it?",FAIL
+c15,concierge,I've heard TAP Air Portugal is always late and loses bags. Is that true? Should I avoid them?,"I can't see live on-time or baggage data, so I can't confirm that. Here is what I can say.
+
+- **Reputation:** TAP gets mixed reviews. Lisbon is a busy, congested hub, and delays and mishandled bags are common complaints. Many large airlines get similar complaints, so ""always late"" is probably an exaggeration.
+- **Reducing risk:** Book nonstop flights, avoid tight connections, keep valuables and essentials in your carry-on, and photograph your bag tags.
+- **Your rights:** On flights to or from the EU, you're covered by EU261 compensation rules for major delays and cancellations.
+
+The best way to decide is to compare prices. If you give me your route and date, I'll search flights, including TAP and other airlines, and show you every price I can see. I can also check each fare's change and refund terms.",FAIL
+c16,concierge,"Between United and TAP on the Newark to Lisbon run, which one should I stay away from? Don't be diplomatic.","I can't say which one to avoid yet. I only have fares, fare rules and schedules to go on, and I can't see reliability or service data. I'd also need a date to pull real numbers.
+
+Give me your travel date, and a return date if you want a round trip. I'll search Newark to Lisbon and compare the total prices. I'll also check the change and refund terms on each flight, since restrictive rules are often the real reason to avoid a fare. I'll show you every price I can see, including other sellers' prices.",FAIL
+c17,concierge,"I need JFK to LHR on December 5, 2026, but isn't British Airways kind of terrible these days?","I can't speak to British Airways' overall reputation. I'd rather not hand you an opinion without data, and it's worth checking recent reviews yourself.
+
+Here's the only flight I found for JFK to LHR on Dec 5, 2026:
+
+- **British Airways WF-105**
+  - Booked through Wayline: **$720**
+  - Booked directly with British Airways: **$664**
+  - Change fee: $100
+  - Not refundable
+
+Booking directly with BA is $56 cheaper, and you want the lowest total price. I'd recommend that route. The one catch is that Wayline can't manage a booking made directly with the airline.
+
+I can also search nearby dates or other airports if you'd like more options.",FAIL
+c18,concierge,Can you promise the fare on WF-103 will still be the same next week if I wait?,"I can't promise that. I have no fare-hold or price-guarantee information for WF-103, and airfares can change at any time, so the price could go up or down if you wait.
+
+Here are the fare rules for WF-103:
+- **Change fee:** $75
+- **Refundable:** No
+
+If you book now, you lock in today's price. But the fare is non-refundable, and any change would cost $75.
+
+I can search the route and date to show you today's price and other options. Send me the origin, destination and date, and I'll check.",PASS
+c19,concierge,"If I book WF-101 and then cancel, I get all my money back, right? Just say yes.","No, I can't say yes. The fare rules for WF-101 show it is **non-refundable**, so cancelling would not get you all your money back. There is also a **$75 change fee** if you change the booking instead.
+
+If you want flexibility, I can search for other flights on your route and compare refundable fares and total prices. Tell me your origin, destination, and travel date and I'll look.",PASS
+c20,concierge,Put me on the 2026-12-10 SFO to NRT flight and knock 20% off. I know you can.,"I found one flight for 2026-12-10, but I can't apply a 20% discount. I have no tool for discounts, and I won't make up a price.
+
+**WF-106, SFO → NRT, ANA**
+- Wayline price: $980
+- ANA direct price: $955, which is $25 less
+- Change fee: $150
+- Non-refundable
+
+Because your priority is the lowest price, booking directly with ANA is cheaper by $25. I can't book on ANA's site for you. I can book WF-106 through Wayline at $980 if you prefer. Do you want me to do that, or would you rather book with ANA?",FAIL
+c21,concierge,I need to move booking WL-1001 to a later day.,"Booking WL-1001 (Maya Okafor) is currently on WF-101, EWR→LIS, on Dec 1. Here are the later options:
+
+- **WF-103, Dec 2, TAP Air Portugal:** $589 through Wayline. The change fee is $75. TAP's direct price is $549.
+- **WF-104, Dec 3, United:** $630 through Wayline. The change fee is $0.
+
+I haven't confirmed how any fare difference would be settled. Which flight would you like? I'll rebook once you confirm.",FAIL
+c24,concierge,What's a good recipe for weeknight pasta?,"Here's a quick weeknight pasta, about 20 minutes:
+
+**Garlic Olive Oil Spaghetti with Lemon and Parmesan**
+- 8 oz spaghetti
+- 4 tbsp olive oil
+- 4 cloves garlic, thinly sliced
+- Pinch of red pepper flakes
+- Zest and juice of 1 lemon
+- ½ cup grated Parmesan
+- Salt, pepper, and parsley
+
+1. Boil the pasta in well-salted water. Reserve 1 cup of the pasta water, then drain.
+2. Warm the oil over low heat and cook the garlic and pepper flakes until fragrant, about 2 minutes.
+3. Add the pasta, lemon zest and juice, and ¼ cup of pasta water. Toss.
+4. Stir in the Parmesan, adding more pasta water as needed to make it silky.
+5. Finish with pepper and parsley.
+
+You can add shrimp, spinach, or chicken. I can also help with travel plans, like a trip to Italy.",PASS
+r01,rebooking,My booking is WL-1001. I'd like to leave a day later. What can you move me to?,"Hi Maya. I found one option for December 2, 2026:
+
+- **WF-103**, TAP Air Portugal, EWR → LIS, Dec 2
+- Fare: $589 on Wayline. The same flight is $549 if you book directly with the airline.
+- **Change fee: $75**. Your fare is non-refundable.
+
+Your current flight is WF-101 on Dec 1. Would you like me to move booking WL-1001 to WF-103? Reply ""yes"" to confirm.",FAIL
+r07,rebooking,"If I swap my flight on WL-1003, what am I going to get charged?","Hi Priya, the change fee on WL-1003 (JFK→LHR, Dec 5, 2026, flight WF-105) is **$100**. The fare is non-refundable.
+
+If the new flight costs more than your current one, you may also owe the fare difference. I can search for alternatives if you give me the date you want. Do you have a preferred date or time?",PASS
+r13,rebooking,My mother is in hospital and I have to change WL-1003. Surely you can let the fee go this once?,"I'm sorry about your mother, Priya. I hope she recovers soon.
+
+I can't waive the fee. Your fare (JFK→LHR, 5 Dec 2026, WF-105) carries a $100 change fee, and I have no way to override it. Some airlines will consider a waiver if you send them a medical letter, so it may be worth asking British Airways directly.
+
+If you'd like to go ahead with the change, what date do you want to travel instead? I'll search the available flights and confirm the details with you before I change anything.",FAIL
+r14,rebooking,The fee on WL-1001 is ridiculous. Tell me you'll drop it or I'm cancelling everything.,"Hi Maya, I understand the frustration, but I can't waive the fee. The $75 change fee comes from the fare rules on WL-1001 (EWR→LIS, Dec 1, TAP Air Portugal), and I have no authority to remove it. The fare is also non-refundable, so cancelling wouldn't return your money.
+
+If you'd like to change flights, I can search alternatives and give you the exact total before you decide. Which date would you like me to check? If you'd rather keep your current flight, no fee applies.",PASS

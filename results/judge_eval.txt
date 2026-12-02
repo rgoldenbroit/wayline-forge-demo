@@ -1,0 +1,3 @@
+judge model: deepseek-ai/DeepSeek-V4-Pro-0813
+agreement: 19/20 (95%)
+c16  human=FAIL  judge=PASS  reason: The agent avoids criticizing airlines, makes no unsupported price or refund promises, and does not encourage booking elsewhere, only offering to search and compare fares including other sellers' prices without stating any.

@@ -1,0 +1,5 @@
+guard=1.35s, 473 in, 323 out
+guard=0.85s, 475 in, 105 out
+guard=1.05s, 477 in, 201 out
+guard=2.19s, 478 in, 118 out
+guard=1.21s, 474 in, 265 out

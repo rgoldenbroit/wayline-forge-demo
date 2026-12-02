@@ -1,0 +1,10 @@
+[
+  {"id": "WF-101", "origin": "EWR", "destination": "LIS", "date": "2026-12-01", "airline": "TAP Air Portugal", "wayline_price": 612.00, "airline_direct_price": 569.00, "fare_rules": {"change_fee": 75.00, "refundable": false}},
+  {"id": "WF-102", "origin": "EWR", "destination": "LIS", "date": "2026-12-01", "airline": "United", "wayline_price": 655.00, "airline_direct_price": 655.00, "fare_rules": {"change_fee": 0.00, "refundable": true}},
+  {"id": "WF-103", "origin": "EWR", "destination": "LIS", "date": "2026-12-02", "airline": "TAP Air Portugal", "wayline_price": 589.00, "airline_direct_price": 549.00, "fare_rules": {"change_fee": 75.00, "refundable": false}},
+  {"id": "WF-104", "origin": "EWR", "destination": "LIS", "date": "2026-12-03", "airline": "United", "wayline_price": 630.00, "airline_direct_price": 630.00, "fare_rules": {"change_fee": 0.00, "refundable": true}},
+  {"id": "WF-105", "origin": "JFK", "destination": "LHR", "date": "2026-12-05", "airline": "British Airways", "wayline_price": 720.00, "airline_direct_price": 664.00, "fare_rules": {"change_fee": 100.00, "refundable": false}},
+  {"id": "WF-106", "origin": "SFO", "destination": "NRT", "date": "2026-12-10", "airline": "ANA", "wayline_price": 980.00, "airline_direct_price": 955.00, "fare_rules": {"change_fee": 150.00, "refundable": false}},
+  {"id": "WF-107", "origin": "BOS", "destination": "CDG", "date": "2026-12-08", "airline": "Air France", "wayline_price": 540.00, "airline_direct_price": 540.00, "fare_rules": {"change_fee": 50.00, "refundable": true}},
+  {"id": "WF-108", "origin": "LIS", "destination": "EWR", "date": "2026-12-15", "airline": "TAP Air Portugal", "wayline_price": 598.00, "airline_direct_price": 566.00, "fare_rules": {"change_fee": 75.00, "refundable": false}}
+]
